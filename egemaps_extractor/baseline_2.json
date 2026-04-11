@@ -1,0 +1,19 @@
+{
+  "f0_mean_hz": 229.7667,
+  "f0_range_hz": 33.6333,
+  "loudness_mean": 0.2402,
+  "shimmer_mean_db": 0.9963,
+  "speaking_rate_syl_per_sec": 5.59,
+  "pause_ratio": 0.4047,
+  "alpha_ratio": -16.9291,
+  "hammarberg_index": 27.4385,
+  "voiced_seg_rate": 2.114,
+  "jitter_mean_pct": 2.19,
+  "source": "calibrated",
+  "n_files": 3,
+  "wav_files": [
+    "D:\\Owndata\\audio\\audio_2\\audio_2_03.wav",
+    "D:\\Owndata\\audio\\audio_2\\audio_2_02.wav",
+    "D:\\Owndata\\audio\\audio_2\\audio_2_11.wav"
+  ]
+}
