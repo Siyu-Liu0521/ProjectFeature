@@ -1,0 +1,12 @@
+# eGeMAPS Extractor — Python dependencies
+# Install: pip install -r requirements.txt
+#
+# NOTE: Does NOT require SpeechBrain, PyTorch, or any GPU library.
+# Runs entirely on CPU.
+
+opensmile>=2.5.0       # eGeMAPS feature extraction (wraps openSMILE C++ binary)
+librosa>=0.10.0        # F0 trend, speaking rate, pause ratio
+numpy>=1.24.0          # array operations
+tqdm>=4.65.0           # progress bar for batch processing
+soundfile>=0.12.0      # audio I/O backend for librosa
+sounddevice>=0.4.6     # real-time microphone recording (record_audio.py only)
